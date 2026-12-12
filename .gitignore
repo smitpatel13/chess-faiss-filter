@@ -1,0 +1,9 @@
+# Downloaded Lichess database and generated artifacts.
+sources/
+data/
+
+# Local Python and operating system files.
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
